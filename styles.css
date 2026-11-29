@@ -1,0 +1,36 @@
+.vsb-status-card {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  background: var(--background-secondary);
+}
+
+.vsb-status-card strong { font-size: var(--font-ui-medium); }
+.vsb-status-card span { color: var(--text-muted); font-size: var(--font-ui-small); }
+.vsb-status-card .vsb-encryption { color: var(--text-success); }
+
+.vsb-log-list {
+  max-height: 260px;
+  margin: 8px 0 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  list-style: none;
+}
+
+.vsb-log-list li {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, auto) 1fr;
+  gap: 10px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: var(--font-ui-smaller);
+}
+
+.vsb-log-list li:last-child { border-bottom: 0; }
+.vsb-log-list time { color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.vsb-log-empty { padding: 12px; color: var(--text-muted); }

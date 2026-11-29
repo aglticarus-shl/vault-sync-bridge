@@ -1,0 +1,9 @@
+{
+  "id": "vault-sync-bridge",
+  "name": "Vault Sync Bridge",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Synchronize Markdown vaults with a paired private server.",
+  "author": "Community",
+  "isDesktopOnly": false
+}
